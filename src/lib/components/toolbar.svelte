@@ -1,5 +1,5 @@
 <script>
-	export let players;
+	let { players = $bindable() } = $props();
 </script>
 
 <div class="mb-4 flex justify-between p-2">
