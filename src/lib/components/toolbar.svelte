@@ -9,7 +9,7 @@
 		<select
 			id="player-count-select"
 			bind:value={players}
-			class="rounded border border-slate-300 bg-slate-100 p-1"
+			class="rounded border border-slate-300 bg-slate-100 p-1 active:bg-slate-300"
 		>
 			<option value={2}>2</option>
 			<option value={3}>3</option>

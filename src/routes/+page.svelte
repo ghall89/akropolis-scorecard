@@ -1,7 +1,11 @@
 <script>
 	import ScoreCard from '../lib/components/score-card.svelte';
+	import Toolbar from '../lib/components/toolbar.svelte';
+
+	let players = 4;
 </script>
 
-<div class="p-1">
-	<svelte:component this={ScoreCard} />
-</div>
+<main class="p-1">
+	<Toolbar bind:players />
+	<ScoreCard {players} />
+</main>
