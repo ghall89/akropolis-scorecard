@@ -27,8 +27,8 @@
 <div class="flex flex-col gap-2 px-2 not-last:border-r">
 	<input class="text-field" type="text" bind:value={score.name} />
 	<div class="flex justify-around">
-		<div class="size-5"><svelte:component this={HexIcon} /></div>
 		<div class="size-5"><svelte:component this={StarIcon} /></div>
+		<div class="size-5"><svelte:component this={HexIcon} /></div>
 	</div>
 	<div class="flex gap-2">
 		<input class="text-field" type="number" bind:value={score.blue.districts} />
